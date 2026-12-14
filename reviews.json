@@ -2,6 +2,6 @@
   "rating": 4.9,
   "count": 295,
   "updated": "2026-12-12T19:19:06+00:00",
-  "checked": "2026-12-13T18:52:13+00:00",
-  "last_error": "TypeError: float() argument must be a string or a real number, not 'NoneType'"
+  "checked": "2026-12-14T20:28:06+00:00",
+  "last_error": "RuntimeError: SerpApi error: Failed to retrieve maps results."
 }
