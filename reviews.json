@@ -1,7 +1,6 @@
 {
   "rating": 4.9,
-  "count": 295,
-  "updated": "2026-12-12T19:19:06+00:00",
-  "checked": "2026-12-14T20:28:06+00:00",
-  "last_error": "RuntimeError: SerpApi error: Failed to retrieve maps results."
+  "count": 297,
+  "updated": "2026-12-16T00:02:39+00:00",
+  "checked": "2026-12-16T00:02:39+00:00"
 }
